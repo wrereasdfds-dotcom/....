@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="ma.forevertechnology.missionflow.presentation.dashboard.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/missionsFragment"
+        android:name="ma.forevertechnology.missionflow.presentation.missions.MissionsFragment"
+        android:label="Missions">
+        <action
+            android:id="@+id/action_missionsFragment_to_missionDetailFragment"
+            app:destination="@id/missionDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/missionDetailFragment"
+        android:name="ma.forevertechnology.missionflow.presentation.missiondetail.MissionDetailFragment"
+        android:label="Détail mission" />
+
+    <fragment
+        android:id="@+id/consultantsFragment"
+        android:name="ma.forevertechnology.missionflow.presentation.consultants.ConsultantsFragment"
+        android:label="Consultants" />
+</navigation>

@@ -1,0 +1,10 @@
+<resources>
+    <color name="ft_blue">#0E3A5B</color>
+    <color name="ft_blue_dark">#082A43</color>
+    <color name="ft_accent">#00A6A6</color>
+    <color name="ft_surface">#F5F7FA</color>
+    <color name="ft_warning">#B26A00</color>
+    <color name="ft_success">#1B7F3A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

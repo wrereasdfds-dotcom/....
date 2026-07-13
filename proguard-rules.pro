@@ -1,0 +1,3 @@
+-keep class ma.forevertechnology.missionflow.data.remote.dto.** { *; }
+-keep class com.squareup.moshi.** { *; }
+-dontwarn javax.annotation.**
